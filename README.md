@@ -149,9 +149,3 @@ This project is released under the **GNU General Public License v3.0 (GPLv3)**. 
 **Short version:** if you distribute the program (or modified versions), you must also distribute the source and license those derivatives under GPLv3. See the `LICENSE` file and the [GNU website](https://www.gnu.org/licenses/gpl-3.0.html) for legal details.
 
 ---
-
-_Made with 🩷 and ☕_
-
-```
-
-```
