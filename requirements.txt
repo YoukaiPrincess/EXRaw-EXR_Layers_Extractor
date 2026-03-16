@@ -1,0 +1,6 @@
+# runtime requirements for exraw
+OpenEXR
+Imath
+numpy>=1.24
+imageio>=2.27
+tifffile>=2023.10
